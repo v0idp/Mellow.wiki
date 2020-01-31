@@ -20,7 +20,7 @@ Mellow creates a Discord Bot which can communicate with several APIs like [Ombi]
 **DISCLAIMER: Ombi & Tautulli are the only supported platforms right now. Sonarr + Radarr support are coming soon.**
 ***
 
-# 2. Discord Bot Creation
+# 2. Discord Bot Invite
 
 Before setting Mellow up, you'll need a Discord server with your bot inside.
 You can check the official Discord website for more information: https://discordapi.com/permissions.html
@@ -57,18 +57,17 @@ After starting the bot you will need to configure it by visiting youripordomain:
 * Owner ID
   * Your Discord ID. To get it from the desktop app, enable "Developer Mode" under "Appearance" advanced settings.
 * Command Prefix
-  * Eg. /mybot, or !mellow
+  * Eg. /, or !
 
 ### Ombi Settings
 
 * Define your ombi host, port, and API key.
-* As of 23/04/2019, **there is a known issue if you leave "Ombi Username" empty**. Put your Ombi username.
 
 # 4. Usage
 
-**_This wiki will assume your prefix is /mybot._**
+**_This wiki will assume your prefix is /**
 
-Use /mybothelp or /mybot help to view the commands list.
+Use /help to view the commands list.
 
 The main commands are
 * Ombi
