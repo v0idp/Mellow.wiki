@@ -13,7 +13,7 @@ Mellow creates a Discord Bot which can communicate with several APIs like [Ombi]
 **DISCLAIMER: Ombi & Tautulli are the only supported platforms right now. Sonarr + Radarr support are coming soon.**
 ***
 
-# 2.  Discord Bot Creation
+# 2. Discord Bot Creation
 
 Before setting Mellow up, you'll need a Discord server with your bot inside.
 You can check the official Discord website for more information: https://discordapi.com/permissions.html
