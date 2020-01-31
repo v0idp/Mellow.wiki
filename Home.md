@@ -66,13 +66,13 @@ The main commands are
   * libraries: get a list of all libraries on your server
   * refreshlibraries: refresh all libraries in tautulli
 
-# Docker Setup and Start
+# 5. Docker Setup and Start
 If you want to use this bot in a docker container you have to follow these steps:
 
-## Pull from docker hub:
+## a. Pull from docker hub:
  `docker pull voidp/mellow`
 
-## Run docker image:
+## b. Run docker image:
 `docker run -d --restart=unless-stopped --name mellow \`
    `-v /opt/appdata/mellow/:/usr/src/app/data/ \`
    `-e JWT_SECRET=random_string`
