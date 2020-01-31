@@ -8,7 +8,7 @@ _**Table of Contents**_
 
 # 1. Intro
 
-Mellow creates a Discord Bot which can communicate with several APIs like [[Ombi]], [[Sonarr]], [[Radarr]] and [[Tautulli]]. From the bot, in Discord, you can search and request in Ombi, get a list of all content from Tautulli and more!
+Mellow creates a Discord Bot which can communicate with several APIs like [Ombi](https://github.com/tidusjar/Ombi), [Sonarr](https://github.com/Sonarr/Sonarr), [Radarr](https://github.com/Radarr/Radarr) and [Tautulli](https://github.com/Tautulli/Tautulli). From the bot, in Discord, you can search and request in Ombi, get a list of all content from Tautulli and more!
 
 **DISCLAIMER: Ombi & Tautulli are the only supported platforms right now. Sonarr + Radarr support are coming soon.**
 ***
