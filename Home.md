@@ -2,8 +2,8 @@ _**Table of Contents**_
 
 1. [Intro](#1-intro)
 2. [Discord Bot Creation](#2-discord-bot-creation)
-3. [Discord Bot Configuuration](#3discord-bot-configuration)
-4. [Useage](#4-useage)
+3. [Discord Bot Configuration](#3-discord-bot-configuration)
+4. [Useage](#4-usage)
 5. [Docker Setup and Start](#5-docker-setup-and-start)
 
 # 1. Intro
